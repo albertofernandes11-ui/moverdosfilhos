@@ -198,6 +198,13 @@ a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid 
 /* the house + pilares */
 .house-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
 .house-grid > * { min-width: 0; }
+.house-photos { display: block; margin-top: 56px; text-decoration: none; color: var(--cream); }
+.house-photos .strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.house-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; transition: filter .3s ease; }
+.house-photos:hover img { filter: brightness(1.08); }
+.house-photos .cta { display: inline-block; margin-top: 16px; font-weight: 600; font-size: 14px; border-bottom: 1.5px solid var(--gold); padding-bottom: 6px; }
+.house-photos:hover .cta { color: var(--gold); }
+@media (max-width: 760px) { .house-photos .strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } .house-photos img:nth-child(n+4) { display: none; } }
 .house-grid .text { display: grid; gap: 16px; margin-top: 24px; }
 .ways { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line-night); }
 .ways li { display: grid; grid-template-columns: 44px 1fr; gap: 18px; padding-block: 22px; border-bottom: 1px solid var(--line-night); }
@@ -364,8 +371,8 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
     </div>
     <div class="wrap window-wrap">
       <figure class="window" style="margin:0">
-        <img src="img/grupo.jpg" alt="Grupo reunido em uma sala de estar, orando e adorando com violão e velas acesas" width="941" height="405">
-        <figcaption>Oração, adoração e comunhão em casa.</figcaption>
+        <img src="img/encontro-the-house.jpg" alt="Três momentos de um encontro do The House: uma jovem adorando com as mãos erguidas ao lado de músicos com violão, uma roda de oração de mãos dadas com uma criança e uma mulher adorando de olhos fechados" width="1456" height="620">
+        <figcaption>Um encontro do The House: oração, adoração e comunhão em casa.</figcaption>
       </figure>
     </div>
   </section>
@@ -452,6 +459,14 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
           <span class="when">Hoje, o próximo passo</span>
           <h3>Nasce o The House</h3>
           <p>O movimento ganha seu primeiro braço: encontros nas casas para buscar a presença de Deus. E a Move Store está a caminho.</p>
+          <a class="photos-link" href="the-house-2026/index.html">
+            <span class="thumbs" aria-hidden="true">
+              <img src="the-house-2026/miniaturas/foto-01.jpg" alt="">
+              <img src="the-house-2026/miniaturas/foto-04.jpg" alt="">
+              <img src="the-house-2026/miniaturas/foto-07.jpg" alt="">
+            </span>
+            <span>Ver as fotos do The House<small>18 fotos de um encontro</small></span>
+          </a>
         </li>
       </ol>
       <div class="mural" aria-label="Fotos dos nossos encontros">
@@ -492,6 +507,17 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
         </ul>
       </div>
 
+      <a class="house-photos" href="the-house-2026/index.html">
+        <span class="strip" aria-hidden="true">
+          <img src="the-house-2026/miniaturas/foto-02.jpg" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-06.jpg" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-03.jpg" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-10.jpg" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-08.jpg" alt="" loading="lazy">
+        </span>
+        <span class="cta">Ver as 18 fotos do encontro <span aria-hidden="true">→</span></span>
+      </a>
+
       <div class="pillars" id="pilares">
         <h3 class="title">Quatro marcas de cada encontro</h3>
         <div class="pillar-row">
@@ -527,7 +553,7 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
         <h2 class="h2">Existe um lugar. Uma casa.</h2>
         <p class="muted">Um minuto sobre por que vale a pena sair da rotina e se reunir para adorar a Deus no mesmo propósito.</p>
       </div>
-      <video controls playsinline preload="metadata" poster="img/video-capa.jpg" aria-label="Vídeo do The House">
+      <video controls playsinline preload="metadata" poster="img/video-capa.jpg?v=2" aria-label="Vídeo do The House">
         <source src="video/the-house.mp4" type="video/mp4">
       </video>
     </div>
