@@ -241,6 +241,8 @@ a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid 
 /* agenda */
 .agenda-head { display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: end; justify-content: space-between; }
 .agenda-head p { max-width: 46ch; }
+.agenda-next { margin-top: 28px; }
+.agenda-next a { color: var(--gold-ink); }
 .agenda { list-style: none; margin: 48px 0 0; padding: 0; border-top: 2px solid var(--ink); }
 .ag { display: grid; grid-template-columns: 150px 1fr 110px; gap: 28px; align-items: center; padding-block: 24px; border-bottom: 1px solid var(--line-paper); }
 .ag-date { display: grid; gap: 2px; }
@@ -359,7 +361,7 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
         <h1 id="titulo" class="crescendo"><span class="c1">Uma casa,</span><span class="c2">um altar,</span><span class="c3">um mover.</span></h1>
         <p class="lede">A rotina tenta nos consumir. Mas existe um lugar onde as tensões são aliviadas e a gente se rende na presença de Deus. Começamos na minha casa, depois na sua.</p>
         <div class="ctas">
-          <a class="btn btn-solid" href="#agenda">Ver a agenda</a>
+          <a class="btn btn-solid" href="#agenda">O que vivemos</a>
           <a class="btn btn-ghost" href="#video">Assistir ao vídeo</a>
         </div>
       </div>
@@ -563,17 +565,26 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
     <div class="wrap">
       <div class="agenda-head">
         <div>
-          <p class="kicker">Nossa agenda</p>
-          <h2 class="h2">Novembro e dezembro</h2>
+          <p class="kicker">O que vivemos</p>
+          <h2 class="h2">Outubro, novembro e dezembro</h2>
         </div>
-        <p class="muted">Anote na agenda e venha com a gente. Traga alguém com você: todos são bem-vindos.</p>
+        <p class="muted">Três meses de casas abertas, ruas, cinema e mesa do Senhor. Obrigado a cada um que esteve com a gente. Que venham os próximos encontros!</p>
       </div>
       <ul class="agenda">
         <li class="ag">
-          <div class="ag-date tbd"><span class="d">Em breve</span><span class="m">Novembro</span><span class="wd">Data a definir</span></div>
+          <div class="ag-date"><span class="d">23</span><span class="m">Outubro</span><span class="wd">Sexta-feira</span></div>
+          <div>
+            <p class="ag-tag">The House</p>
+            <h3>Uma casa, um altar, um mover</h3>
+            <p class="ag-info">Encontro de oração, presença, dons e ativação, na Rua Manoel Martins Pereira, nº 23</p>
+          </div>
+          <img src="img/ag-23-outubro.jpg" alt="Convite do encontro do The House de 23 de outubro" width="360" height="480" loading="lazy">
+        </li>
+        <li class="ag">
+          <div class="ag-date tbd"><span class="d">Nov</span><span class="m">Novembro</span><span class="wd">Move Cine</span></div>
           <div>
             <p class="ag-tag">Move Cine · The Chosen</p>
-            <h3>Inauguração da 6ª temporada, episódio 2</h3>
+            <h3>Estreia da 6ª temporada, episódio 2</h3>
             <p class="ag-info">Terraço do Bravo Zulu, Waldenir</p>
           </div>
           <img src="img/ag-thechosen.jpg" alt="Cartaz de The Chosen, 6ª temporada" width="360" height="480" loading="lazy">
@@ -583,7 +594,7 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
           <div>
             <p class="ag-tag">Evangelismo</p>
             <h3>Manifestação dos Filhos</h3>
-            <p class="ag-info">A partir das 9h, na Penha</p>
+            <p class="ag-info">Evangelismo nas ruas da Penha</p>
           </div>
           <img src="img/ag-manifestacao.jpg" alt="Arte da Manifestação dos Filhos" width="360" height="480" loading="lazy">
         </li>
@@ -591,30 +602,31 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
           <div class="ag-date"><span class="d">27</span><span class="m">Novembro</span><span class="wd">Sexta-feira</span></div>
           <div>
             <p class="ag-tag">The House · Posse</p>
-            <h3>Com a presença do Pastor Feitosa</h3>
-            <p class="ag-info">Às 19h30</p>
+            <h3>Visita do Pastor Roberto Feitosa</h3>
+            <p class="ag-info">Noite de culto no The House Posse</p>
           </div>
-          <img src="img/ag-pastor-feitosa.jpg" alt="Foto do Pastor Feitosa" width="360" height="480" loading="lazy">
+          <img src="img/ag-pastor-feitosa.jpg" alt="Foto do Pastor Roberto Feitosa" width="360" height="480" loading="lazy">
         </li>
         <li class="ag">
-          <div class="ag-date tbd"><span class="d">Em breve</span><span class="m">Dezembro</span><span class="wd">Data a definir</span></div>
+          <div class="ag-date tbd"><span class="d">Dez</span><span class="m">Dezembro</span><span class="wd">The House</span></div>
           <div>
             <p class="ag-tag">The House</p>
             <h3>Rosa dos Ventos</h3>
-            <p class="ag-info">Mais informações em breve</p>
+            <p class="ag-info">Mais uma casa aberta para buscar a presença de Deus</p>
           </div>
           <img src="img/ag-thehouse.jpg" alt="Logo do The House" width="360" height="480" loading="lazy">
         </li>
         <li class="ag">
-          <div class="ag-date tbd"><span class="d">Em breve</span><span class="m">Dezembro</span><span class="wd">Data a definir</span></div>
+          <div class="ag-date"><span class="d">13</span><span class="m">Dezembro</span><span class="wd">Domingo</span></div>
           <div>
-            <p class="ag-tag">Move Social</p>
-            <h3>Orfanato Santa Bárbara</h3>
-            <p class="ag-info">Vila de Cava, mais informações em breve</p>
+            <p class="ag-tag">Santa Ceia</p>
+            <h3>Era Eu</h3>
+            <p class="ag-info">Celebramos juntos a Ceia do Senhor, lembrando que Jesus tomou o nosso lugar</p>
           </div>
-          <img src="img/ag-santa-barbara.jpg" alt="Logo da Fundação Santa Bárbara" width="360" height="480" loading="lazy">
+          <img src="img/ag-santa-ceia.jpg" alt="Arte da Santa Ceia Era Eu: um cordeiro com uma coroa de espinhos" width="360" height="480" loading="lazy">
         </li>
       </ul>
+      <p class="muted agenda-next">Próximo passo: a visita do Move Social ao <a href="#move-social">Orfanato Santa Bárbara</a>, com data a definir. Acompanhe as novidades no nosso Instagram.</p>
     </div>
   </section>
 
