@@ -148,6 +148,8 @@ a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid 
 }
 .window { position: relative; }
 .window img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; border-radius: 18px 18px 0 0; }
+.window-media { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; border-radius: 18px 18px 0 0; overflow: hidden; background: #000; }
+.window-media video { display: block; width: 100%; aspect-ratio: 720 / 920; max-height: 520px; object-fit: cover; }
 .window figcaption { display: block; } @media (max-width: 640px) { .window figcaption { display: none; } }
 .window figcaption { position: absolute; left: 24px; bottom: 18px; color: var(--cream); font-size: 14px; text-shadow: 0 1px 8px rgba(0,0,0,0.7); }
 
@@ -373,7 +375,11 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
     </div>
     <div class="wrap window-wrap">
       <figure class="window" style="margin:0">
-        <img src="img/encontro-the-house.jpg" alt="Três momentos de um encontro do The House: uma jovem adorando com as mãos erguidas ao lado de músicos com violão, uma roda de oração de mãos dadas com uma criança e uma mulher adorando de olhos fechados" width="1456" height="620">
+        <div class="window-media" role="img" aria-label="Três momentos de adoração em um encontro do The House: uma jovem com a mão erguida ao lado de dois irmãos tocando violão, um jovem cantando com violão e uma irmã adorando de olhos fechados com as mãos erguidas">
+          <video src="video/the-house-1.mp4" poster="img/the-house-1-capa.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+          <video src="video/the-house-2.mp4" poster="img/the-house-2-capa.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+          <video src="video/the-house-3.mp4" poster="img/the-house-3-capa.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+        </div>
         <figcaption>Um encontro do The House: oração, adoração e comunhão em casa.</figcaption>
       </figure>
     </div>
@@ -463,11 +469,11 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
           <p>O movimento ganha seu primeiro braço: encontros nas casas para buscar a presença de Deus. E a Move Store está a caminho.</p>
           <a class="photos-link" href="the-house-2026/index.html">
             <span class="thumbs" aria-hidden="true">
-              <img src="the-house-2026/miniaturas/foto-01.jpg" alt="">
-              <img src="the-house-2026/miniaturas/foto-04.jpg" alt="">
-              <img src="the-house-2026/miniaturas/foto-07.jpg" alt="">
+              <img src="the-house-2026/miniaturas/foto-03.jpg?v=2" alt="">
+              <img src="the-house-2026/miniaturas/foto-08.jpg?v=2" alt="">
+              <img src="the-house-2026/miniaturas/foto-11.jpg?v=2" alt="">
             </span>
-            <span>Ver as fotos do The House<small>18 fotos de um encontro</small></span>
+            <span>Ver as fotos do The House<small>23 fotos de um encontro</small></span>
           </a>
         </li>
       </ol>
@@ -511,13 +517,13 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
 
       <a class="house-photos" href="the-house-2026/index.html">
         <span class="strip" aria-hidden="true">
-          <img src="the-house-2026/miniaturas/foto-02.jpg" alt="" loading="lazy">
-          <img src="the-house-2026/miniaturas/foto-06.jpg" alt="" loading="lazy">
-          <img src="the-house-2026/miniaturas/foto-03.jpg" alt="" loading="lazy">
-          <img src="the-house-2026/miniaturas/foto-10.jpg" alt="" loading="lazy">
-          <img src="the-house-2026/miniaturas/foto-08.jpg" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-01.jpg?v=2" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-04.jpg?v=2" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-05.jpg?v=2" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-06.jpg?v=2" alt="" loading="lazy">
+          <img src="the-house-2026/miniaturas/foto-09.jpg?v=2" alt="" loading="lazy">
         </span>
-        <span class="cta">Ver as 18 fotos do encontro <span aria-hidden="true">→</span></span>
+        <span class="cta">Ver as 23 fotos do encontro <span aria-hidden="true">→</span></span>
       </a>
 
       <div class="pillars" id="pilares">
@@ -555,7 +561,7 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
         <h2 class="h2">Existe um lugar. Uma casa.</h2>
         <p class="muted">Um minuto sobre por que vale a pena sair da rotina e se reunir para adorar a Deus no mesmo propósito.</p>
       </div>
-      <video controls playsinline preload="metadata" poster="img/video-capa.jpg?v=2" aria-label="Vídeo do The House">
+      <video controls playsinline preload="metadata" poster="img/video-capa.jpg?v=3" aria-label="Vídeo do The House">
         <source src="video/the-house.mp4" type="video/mp4">
       </video>
     </div>
@@ -783,5 +789,10 @@ footer strong { color: var(--cream); font-family: var(--display); font-size: 18p
   })();
 </script>
 
+<script>
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll(".window-media video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); });
+  }
+</script>
 </body>
 </html>
