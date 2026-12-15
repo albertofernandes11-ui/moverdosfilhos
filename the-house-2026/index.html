@@ -117,7 +117,7 @@ footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-cont
         <p class="lead">Um encontro do The House: louvor com violão na sala, mãos dadas em oração, abraços e lágrimas. Gente de todas as idades buscando juntos a presença de Deus, dentro de casa.</p>
         <div class="chips"><span>Oração</span><span>Presença</span><span>Dons</span><span>Ativação</span></div>
       </div>
-      <figure><img src="fotos/foto-02.jpg" alt="Jovem tocando violão enquanto um senhor ora por ele com a mão em seu ombro" width="720" height="960"></figure>
+      <figure><img src="fotos/foto-04.jpg?v=2" alt="Um homem e uma mulher adorando de olhos fechados durante o encontro" width="960" height="1280"></figure>
     </div>
   </div>
 
@@ -128,7 +128,7 @@ footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-cont
           <p class="eyebrow">Galeria</p>
           <h2>Fotos do encontro</h2>
         </div>
-        <p id="count">18 fotos · toque para ampliar</p>
+        <p id="count">23 fotos · toque para ampliar</p>
       </div>
       <div class="grid" id="grid"></div>
     </div>
@@ -151,7 +151,7 @@ footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-cont
 </footer>
 
 <div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
-  <div class="lb-bar"><span id="lb-pos">1 / 18</span><button class="lb-btn" id="lb-close" type="button" aria-label="Fechar">✕</button></div>
+  <div class="lb-bar"><span id="lb-pos">1 / 23</span><button class="lb-btn" id="lb-close" type="button" aria-label="Fechar">✕</button></div>
   <div class="lb-stage">
     <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Foto anterior">‹</button>
     <img id="lb-img" alt="">
@@ -163,7 +163,7 @@ footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-cont
 <script>
   (function () {
     var SETS = {
-      fotos: { n: 18, dir: "", file: "foto-", grid: "grid", label: "do encontro do The House" }
+      fotos: { n: 23, dir: "", file: "foto-", grid: "grid", label: "do encontro do The House" }
     };
     var lb = document.getElementById("lb"), img = document.getElementById("lb-img"), pos = document.getElementById("lb-pos");
     var current = 0, set = SETS.fotos, lastFocus = null;
@@ -176,7 +176,7 @@ footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-cont
         b.setAttribute("aria-label", "Ampliar foto " + (i + 1) + " de " + st.n);
         b.dataset.i = i; b.dataset.set = key;
         var t = document.createElement("img");
-        t.src = st.dir + "miniaturas/" + name(st, i);
+        t.src = st.dir + "miniaturas/" + name(st, i) + "?v=2";
         t.alt = "Foto " + (i + 1) + " " + st.label;
         t.loading = i < 6 ? "eager" : "lazy";
         b.appendChild(t);
@@ -187,7 +187,7 @@ footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-cont
     function show(i) {
       var TOTAL = set.n;
       current = (i + TOTAL) % TOTAL;
-      img.src = set.dir + "fotos/" + name(set, current);
+      img.src = set.dir + "fotos/" + name(set, current) + "?v=2";
       img.alt = "Foto " + (current + 1) + " " + set.label;
       pos.textContent = (current + 1) + " / " + TOTAL;
     }
